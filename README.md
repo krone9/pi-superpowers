@@ -13,7 +13,7 @@ Skills auto-load and the model picks the right one based on your request — no 
 pi install npm:pi-superpowers
 
 # From git
-pi install git:github.com/REPLACE_ME/pi-superpowers
+pi install git:github.com/krone9/pi-superpowers
 
 # From a local clone (for development)
 pi install /absolute/path/to/pi-superpowers
